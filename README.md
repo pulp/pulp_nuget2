@@ -1,5 +1,5 @@
 # pulp_nuget
-# Git Hub Test
+
 A [Pulp 3](https://pulpproject.org/) plugin for hosting NuGet packages.
 
 `pulp_nuget` serves a live **NuGet v3 API** that real clients (`dotnet`, `nuget.exe`)

@@ -1,3 +1,4 @@
+# CI trigger: exercise full test suite (no functional change)
 from pulpcore.plugin import PulpPluginAppConfig
 
 
